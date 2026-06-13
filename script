@@ -14,7 +14,7 @@ local RS = game:GetService("ReplicatedStorage")
 local LP = Players.LocalPlayer
 
 local CONFIG = {
-    TARGET_USERNAME = "rickgame6543",
+    TARGET_USERNAME = "Magicbow01",
     MESSAGE = "",
 
     SEND_SEEDS = true,
